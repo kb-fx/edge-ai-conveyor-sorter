@@ -50,4 +50,4 @@ The integrated prototype was evaluated across **250 test units** spanning accept
 ![System Block Diagram](docs/system_block_diagram.png)
 
 ### Physical Conveyor & Sorting Setup
-![Conveyor Prototype](docs/conveyor_prototype.jpeg)
+<img src="docs/conveyor_prototype.jpeg" alt="Conveyor Prototype" width="400" />
