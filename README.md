@@ -51,3 +51,10 @@ The integrated prototype was evaluated across **250 test units** spanning accept
 
 ### Physical Conveyor & Sorting Setup
 <img src="docs/conveyor_prototype.jpeg" alt="Conveyor Prototype" width="400" />
+
+### Real-Time YOLOv8 Detection Outputs
+<p>
+  <img src="docs/detect_correct.png" alt="Correct Detection 0.92" width="240" />
+  <img src="docs/detect_shape.png" alt="Shape Defect Detection 0.80" width="240" />
+  <img src="docs/detect_colour.png" alt="Colour Defect Detection 0.91" width="240" />
+</p>
